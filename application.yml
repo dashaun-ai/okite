@@ -7,17 +7,17 @@ management:
   otlp:
     metrics:
       export:
-        url: http://lgtm.kansei-services.svc.cluster.local:4318/v1/metrics
+        url: http://172.20.0.1:4318/v1/metrics
         step: 10s
   opentelemetry:
     logging:
       export:
         otlp:
-          endpoint: http://lgtm.kansei-services.svc.cluster.local:4318/v1/logs
+          endpoint: http://172.20.0.1:4318/v1/logs
     tracing:
       export:
         otlp:
-          endpoint: http://lgtm.kansei-services.svc.cluster.local:4318/v1/traces
+          endpoint: http://172.20.0.1:4318/v1/traces
   tracing:
     sampling:
       probability: 1.0

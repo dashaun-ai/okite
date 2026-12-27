@@ -5,6 +5,10 @@ musubi:
       port: 5432
       database: kansei_events
       username: kansei
+      admin:
+        host: postgresql.kansei-services.svc.cluster.local
+        port: 5432
+        username: kansei
     rabbitmq:
       host: rabbitmq.kansei-services.svc.cluster.local
       port: 5672
@@ -14,10 +18,17 @@ musubi:
       host: redis.kansei-services.svc.cluster.local
       port: 6379
     lgtm:
-      host: lgtm.kansei-services.svc.cluster.local
+      host: 172.20.0.1
       otlp-http-port: 4318
       otlp-grpc-port: 4317
-      grafana-url: http://grafana.kansei-services.svc.cluster.local:3000
+      grafana-url: https://grafana.dashaun.cloud
+
+spring:
+  cloud:
+    vault:
+      # Enabled in deployment: Musubi binds kansei-vault and reads/writes per-instance
+      # credentials there. The admin/postgres passwords stay in the CF manifest secrets.
+      enabled: true
 
 management:
   opentelemetry:
