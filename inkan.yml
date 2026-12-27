@@ -1,5 +1,5 @@
 inkan:
-  issuer: https://inkan.dashaun.ai
+  issuer: https://inkan.dashaun.cloud
   web-client:
     redirect-uris:
       - https://kansei.dashaun.ai/login/oauth2/code/inkan

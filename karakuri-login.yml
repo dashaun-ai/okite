@@ -4,7 +4,7 @@ spring:
       client:
         provider:
           inkan:
-            authorization-uri: https://inkan.dashaun.ai/oauth2/authorize
+            authorization-uri: https://inkan.dashaun.cloud/oauth2/authorize
             token-uri: http://inkan.apps.internal:8080/oauth2/token
             user-info-uri: http://inkan.apps.internal:8080/userinfo
             jwk-set-uri: http://inkan.apps.internal:8080/oauth2/jwks
