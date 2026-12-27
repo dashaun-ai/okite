@@ -4,4 +4,4 @@ spring:
       client:
         registration:
           github:
-            redirect-uri: https://inkan.dashaun.ai/login/oauth2/code/github
+            redirect-uri: https://inkan.dashaun.cloud/login/oauth2/code/github
